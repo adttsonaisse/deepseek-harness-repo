@@ -2,7 +2,7 @@
 # Repack dari .deb resmi dsh-tauri/deepseek-harness-desktop. Tanpa debtap.
 
 pkgname=deepseek-harness-desktop-bin
-pkgver=0.34.1
+pkgver=0.34.2
 pkgrel=1
 pkgdesc='DeepSeek Harness desktop application (repack dari .deb resmi)'
 arch=('x86_64')
@@ -19,8 +19,8 @@ depends=(
 conflicts=('deepseek-harness-desktop')
 options=('!strip' '!debug')
 noextract=("Deepseek.Harness.Desktop-${pkgver}_amd64.deb")
-source=("Deepseek.Harness.Desktop-0.34.1_amd64.deb::https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.34.1/Deepseek.Harness.Desktop_0.34.1_amd64.deb")
-sha256sums=('31ee74aafa00e2b1ec3eeb87c10b788ec4b7ba51df919247d795c35da2d82fc5')
+source=("Deepseek.Harness.Desktop-0.34.2_amd64.deb::https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.34.2/Deepseek.Harness.Desktop_0.34.2_amd64.deb")
+sha256sums=('a259f71659a8a0bd3c99331e144703c7609c085bf10db506575c63fbb921084f')
 
 _deb="Deepseek.Harness.Desktop-${pkgver}_amd64.deb"
 
